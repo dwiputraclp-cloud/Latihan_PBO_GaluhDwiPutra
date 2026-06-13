@@ -13,7 +13,6 @@ class TiketVelvet extends Tiket {
         $this->setLayananButler($data['layanan_butler']);
     }
 
-    // Setter
     public function setBantalSelimutPack($bantalSelimutPack) {
         $this->bantalSelimutPack = $bantalSelimutPack;
     }
@@ -22,7 +21,6 @@ class TiketVelvet extends Tiket {
         $this->layananButler = $layananButler;
     }
 
-    // Getter
     public function getBantalSelimutPack() {
         return $this->bantalSelimutPack;
     }
@@ -31,9 +29,9 @@ class TiketVelvet extends Tiket {
         return $this->layananButler;
     }
 
-    // Implementasi method abstract
+    // Overriding method hitungTotalHarga()
     public function hitungTotalHarga() {
-        return $this->jumlah_kursi * $this->hargaDasarTiket;
+        return ($this->jumlah_kursi * $this->hargaDasarTiket) * 1.50;
     }
 
     public function tampilkanInfoFasilitas() {

@@ -13,7 +13,6 @@ class TiketIMAX extends Tiket {
         $this->setEfekGerakFitur($data['efek_gerak_fitur']);
     }
 
-    // Setter
     public function setKacamata3dId($kacamata3dId) {
         $this->kacamata3dId = $kacamata3dId;
     }
@@ -22,7 +21,6 @@ class TiketIMAX extends Tiket {
         $this->efekGerakFitur = $efekGerakFitur;
     }
 
-    // Getter
     public function getKacamata3dId() {
         return $this->kacamata3dId;
     }
@@ -31,9 +29,9 @@ class TiketIMAX extends Tiket {
         return $this->efekGerakFitur;
     }
 
-    // Implementasi method abstract
+    // Overriding method hitungTotalHarga()
     public function hitungTotalHarga() {
-        return $this->jumlah_kursi * $this->hargaDasarTiket;
+        return ($this->jumlah_kursi * $this->hargaDasarTiket) + 35000;
     }
 
     public function tampilkanInfoFasilitas() {

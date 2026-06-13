@@ -13,7 +13,6 @@ class TiketReguler extends Tiket {
         $this->setLokasiBaris($data['lokasi_baris']);
     }
 
-    // Setter
     public function setTipeAudio($tipeAudio) {
         $this->tipeAudio = $tipeAudio;
     }
@@ -22,7 +21,6 @@ class TiketReguler extends Tiket {
         $this->lokasiBaris = $lokasiBaris;
     }
 
-    // Getter
     public function getTipeAudio() {
         return $this->tipeAudio;
     }
@@ -31,7 +29,7 @@ class TiketReguler extends Tiket {
         return $this->lokasiBaris;
     }
 
-    // Implementasi method abstract
+    // Overriding method hitungTotalHarga()
     public function hitungTotalHarga() {
         return $this->jumlah_kursi * $this->hargaDasarTiket;
     }
